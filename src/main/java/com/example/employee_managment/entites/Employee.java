@@ -50,10 +50,4 @@ public class Employee {
     )
     private List<LeaveRequest> leaveRequests = new ArrayList<>();
 
-    @OneToOne(
-            mappedBy = "employee",
-            cascade = CascadeType.ALL,
-            orphanRemoval = true
-    )
-    private UserAccount userAccount;
 }
